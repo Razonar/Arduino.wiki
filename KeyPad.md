@@ -1,6 +1,4 @@
 ## KeyPad
-
-TECLADO MATRICIAL     
  
 Un teclado matricial es un dispositivo que agrupa varios pulsadores y permite controlarlos empleando un número de conductores inferior al que necesitaríamos al usarlos de forma individual. Podemos emplear estos teclados como un controlador para un autómata o un procesador como Arduino.
 Estos dispositivos agrupan los pulsadores en filas y columnas formando una matriz, disposición que da lugar a su nombre. Es frecuente una disposición rectangular pura de NxM columnas, aunque otras disposiciones son igualmente posibles.
@@ -27,6 +25,8 @@ Que visto desde Arduino quedaría de la siguiente forma.
 EJEMPLOS DE CÓDIGO
 Existen varias librerías diseñaras para facilitar la lectura de teclados matriciales en Arduino. Por ejemplo, la librería Keypad, disponible en este enlace. La librería proporciona ejemplos de código, que resulta aconsejable revisar.
 El siguiente ejemplo es una modificación a partir de los disponibles en la librería.
+
+
 #include <Keypad.h>
  
 const byte rowsCount = 4;
